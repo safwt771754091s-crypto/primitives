@@ -10,7 +10,7 @@
     "test:merge:build": "next build && node --test ./scripts/assert-primitive-merge.mjs"
   },
   "dependencies": {
-    "next": "^16.2.11",
+    "next": "^16.4.5",
     "radix-ui": "workspace:*",
     "react": "^19.3.0",
     "react-dom": "^19.3.0"
